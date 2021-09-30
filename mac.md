@@ -1,0 +1,1 @@
+mac address have two important sections the first part is the block id and the device id the first half is the block while the final half is the device. its 48 bits/6 bytes long. it is a unique identifier of a device on the lan.
