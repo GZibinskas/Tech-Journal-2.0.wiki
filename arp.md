@@ -1,0 +1,1 @@
+arp is used to communicate and learn where to send something. it will ask any machine if it knows where something is and if it recognizes an ip address. this is all saved in an arp cache. arp -a shows cache arp -d dumps it.
